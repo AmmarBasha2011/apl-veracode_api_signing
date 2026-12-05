@@ -1,0 +1,20 @@
+{
+  "name": "veracode_api_signing",
+  "package": "veracode-api-signing",
+  "version": "1.0.0",
+  "title": "مكتبة veracode_api_signing — مكتبة veracode_api_signing للغة APL للغة APL",
+  "description": "مكتبة veracode_api_signing للغة APL. كلمات عربية للغة APL تلف حزمة veracode_api_signing.",
+  "entry": "veracode_api_signing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "veracode-api-signing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "veracode_api_signing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-veracode_api_signing"
+}
